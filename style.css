@@ -656,7 +656,7 @@ img { max-width: 100%; display: block; }
     margin: 0 auto;
 }
 .skill-card:nth-child(1) { grid-column: span 2; grid-row: span 2; }
-.skill-card:nth-child(4) { grid-column: span 2; }
+.skill-card:nth-child(4), .skill-card:nth-child(7) { grid-column: span 2; }
 .skill-card {
     padding: 34px;
     display: flex;
@@ -850,7 +850,7 @@ footer a { color: var(--primary); font-weight: 600; }
 @media (max-width: 991px) {
     .info-grid, .edu-content, .contact-content { grid-template-columns: 1fr; }
     .skills-grid { grid-template-columns: repeat(2, 1fr); }
-    .skill-card:nth-child(1), .skill-card:nth-child(4) { grid-column: span 2; grid-row: span 1; }
+    .skill-card:nth-child(1), .skill-card:nth-child(4), .skill-card:nth-child(7) { grid-column: span 2; grid-row: span 1; }
     .projects-grid { grid-template-columns: repeat(2, 1fr); }
     .project-card.featured { grid-column: span 2; flex-direction: column; text-align: left; }
 }
@@ -860,7 +860,7 @@ footer a { color: var(--primary); font-weight: 600; }
     footer { padding: 30px 24px; }
     section { padding-top: 70px; padding-bottom: 70px; }
     .skills-grid, .projects-grid { grid-template-columns: 1fr; }
-    .skill-card:nth-child(1), .skill-card:nth-child(4), .project-card.featured { grid-column: span 1; grid-row: span 1; }
+    .skill-card:nth-child(1), .skill-card:nth-child(4), .skill-card:nth-child(7), .project-card.featured { grid-column: span 1; grid-row: span 1; }
     .info-card { padding: 32px 24px; }
     form .fields { flex-direction: column; gap: 0; }
     .about-stats { gap: 26px; }
@@ -978,3 +978,18 @@ html[data-theme="dark"] .cv-dropdown-menu a { color: var(--text); }
 html[dir="rtl"] a[href^="tel:"], html[dir="rtl"] a[href^="mailto:"], html[dir="rtl"] .js-whatsapp-link,
 html[dir="rtl"] .info-value a { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 html[dir="rtl"] .hero-name, html[dir="rtl"] .sidebar-name { font-family: 'Segoe UI', Tahoma, 'Noto Naskh Arabic', Arial, sans-serif; letter-spacing: 0; }
+
+/* Icônes centrées : Font Awesome, chargé après cette feuille, remplace sinon leur display */
+.skill-card .skill-icon,
+.project-card a.project-thumb.thumb-icon { display: flex; }
+.project-card a.project-thumb.thumb-icon:hover { text-decoration: none; }
+
+/* Mobile : rien ne doit élargir la page (menu fermé visible en arabe) */
+.main-content { overflow-x: clip; }
+@media (max-width: 1024px) {
+    .sidebar { visibility: hidden; transition: transform 0.35s ease, visibility 0.35s; }
+    .sidebar.open { visibility: visible; }
+}
+
+/* Projet sur toute la largeur de la grille */
+@media (min-width: 992px) { .project-card.featured.full { grid-column: 1 / -1; } }
