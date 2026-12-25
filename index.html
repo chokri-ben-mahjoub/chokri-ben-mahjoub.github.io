@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chokri Ben Mahjoub — Développeur Full Stack .NET / Vue.js</title>
-    <meta name="description" content="Portfolio de Chokri Ben Mahjoub, Développeur Full Stack à Sfax, Tunisie. Spécialisé en .NET, Vue.js, intégration Sage 100 et facturation électronique TTN." id="metaDescription">
+    <title>Chokri Ben Mahjoub — Développeur Full Stack .NET / Vue.js / Flutter</title>
+    <meta name="description" content="Portfolio de Chokri Ben Mahjoub, Développeur Full Stack à Sfax, Tunisie. Spécialisé en .NET, Vue.js, Flutter, intégration Sage 100 et facturation électronique TTN." id="metaDescription">
     <meta name="theme-color" content="#050a14">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Chokri Ben Mahjoub — Développeur Full Stack">
-    <meta property="og:description" content="Développeur Full Stack .NET / Vue.js — Sfax, Tunisie.">
+    <meta property="og:description" content="Développeur Full Stack .NET / Vue.js / Flutter — Sfax, Tunisie.">
     <meta property="og:image" content="https://chokri-ben-mahjoub.github.io/images/profile-1.jpg">
     <meta property="og:url" content="https://chokri-ben-mahjoub.github.io/">
 
@@ -21,7 +21,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
 </head>
@@ -104,7 +104,7 @@
                         <span class="orbit-icon" style="--angle:264deg"><i class="fas fa-network-wired"></i></span>
                         <span class="orbit-icon" style="--angle:286deg"><i class="fas fa-cubes"></i></span>
                         <span class="orbit-icon" style="--angle:308deg"><i class="fas fa-chart-line"></i></span>
-                        <span class="orbit-icon" style="--angle:330deg"><i class="fas fa-code"></i></span>
+                        <span class="orbit-icon" style="--angle:330deg"><i class="fab fa-flutter"></i></span>
                     </div>
                 </div>
                 <h2 class="hero-name" data-i18n="name.full">Chokri Ben Mahjoub</h2>
@@ -115,7 +115,7 @@
                 </div>
                 <ul class="hero-stats">
                     <li><b>4+</b><span data-i18n="home.stat.years">ans d'expérience</span></li>
-                    <li><b>6</b><span data-i18n="home.stat.projects">projets en ligne</span></li>
+                    <li><b>9</b><span data-i18n="home.stat.projects">projets en ligne</span></li>
                     <li><b>3</b><span data-i18n="home.stat.langs">langues (AR · FR · EN)</span></li>
                 </ul>
                 <div class="home-btns">
@@ -353,6 +353,14 @@
                         <span>Metabase</span><span>n8n</span><span>Big Data</span><span>Hadoop</span>
                     </div>
                 </div>
+                <div class="skill-card card" data-reveal data-tilt>
+                    <span class="card-spotlight" aria-hidden="true"></span>
+                    <i class="fas fa-mobile-screen-button skill-icon"></i>
+                    <h3 data-i18n="skills.mobile">Développement mobile</h3>
+                    <div class="tag-cloud">
+                        <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Riverpod</span>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -403,6 +411,16 @@
                     <span class="card-spotlight" aria-hidden="true"></span>
                     <a class="project-thumb thumb-icon" href="https://educonnect-web-bm3m.onrender.com/" target="_blank" rel="noopener" tabindex="-1"><i class="fas fa-graduation-cap"></i></a>
                     <div class="project-body"><span class="featured-tag" data-i18n="projects.saas">Plateforme SaaS</span><h3>EduConnect</h3><p data-i18n="projects.educonnect">Plateforme éducative SaaS multi-tenant : cours vidéo, examens à correction automatique et certificats, assistant IA (RAG), paiements Stripe, classes virtuelles, messagerie, rôles (admin, enseignant, élève, parent). Trois langues (FR/EN/AR) avec RTL et thème clair/sombre.</p><ul class="tech-badges"><li>Next.js</li><li>NestJS</li><li>PostgreSQL</li><li>Prisma</li><li>Docker</li></ul><a href="https://educonnect-web-bm3m.onrender.com/" target="_blank" rel="noopener"><span data-i18n="projects.view">Voir le site</span> <i class="fas fa-arrow-up-right-from-square"></i></a> <a href="https://github.com/chokri-ben-mahjoub/educonnect-platform" target="_blank" rel="noopener"><span data-i18n="projects.code">Voir le code</span> <i class="fas fa-arrow-up-right-from-square"></i></a></div>
+                </div>
+                <div class="project-card card " data-reveal data-tilt>
+                    <span class="card-spotlight" aria-hidden="true"></span>
+                    <a class="project-thumb " href="https://equipage-rh.vercel.app/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/projects/equipage.webp" alt="Équipage — gestion des ressources humaines" loading="lazy" width="960" height="600"></a>
+                    <h3>Équipage</h3><p data-i18n="projects.equipage">Application web RH bilingue (FR/AR) avec trois rôles : administrateur, manager et employé. Congés validés en ligne, présences et pointeuse, paie avec fiches PDF, contrats, notes de frais et exports Excel.</p><ul class="tech-badges"><li>React</li><li>TypeScript</li><li>Node.js / Express</li><li>PostgreSQL</li><li>Tailwind CSS</li></ul><a href="https://equipage-rh.vercel.app/" target="_blank" rel="noopener"><span data-i18n="projects.view">Voir le site</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="project-card card featured full" data-reveal data-tilt>
+                    <span class="card-spotlight" aria-hidden="true"></span>
+                    <a class="project-thumb " href="https://registre-cabinet-taupe.vercel.app/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/projects/registre.webp" alt="Registre — gestion de cabinet comptable" loading="lazy" width="960" height="600"></a>
+                    <div class="project-body"><h3>Registre</h3><p data-i18n="projects.registre">Application web pour cabinet d'expertise comptable : dossiers clients, échéancier avec retards et échéances sous 7 jours, suivi du travail et des paiements, honoraires en dinars tunisiens. Sur ordinateur et téléphone, en thème clair ou sombre.</p><ul class="tech-badges"><li>React</li><li>TypeScript</li><li>Node.js / Express</li><li>PostgreSQL</li><li>Tailwind CSS</li></ul><a href="https://registre-cabinet-taupe.vercel.app/" target="_blank" rel="noopener"><span data-i18n="projects.view">Voir le site</span> <i class="fas fa-arrow-up-right-from-square"></i></a></div>
                 </div>
             </div>
         </section>

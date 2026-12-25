@@ -8,8 +8,8 @@ var WHATSAPP_NUMBER = '21695636012'; // +216 95 636 012, format international sa
 // ============================================================
 var translations = {
     fr: {
-        'meta.title': 'Chokri Ben Mahjoub — Développeur Full Stack .NET / Vue.js',
-        'meta.description': "Portfolio de Chokri Ben Mahjoub, Développeur Full Stack à Sfax, Tunisie. Spécialisé en .NET, Vue.js, intégration Sage 100 et facturation électronique TTN.",
+        'meta.title': 'Chokri Ben Mahjoub — Développeur Full Stack .NET / Vue.js / Flutter',
+        'meta.description': "Portfolio de Chokri Ben Mahjoub, Développeur Full Stack à Sfax, Tunisie. Spécialisé en .NET, Vue.js, Flutter, intégration Sage 100 et facturation électronique TTN.",
 
         'name.full': 'Chokri Ben Mahjoub',
         'nav.home': 'Accueil',
@@ -25,7 +25,7 @@ var translations = {
         'home.available': 'Disponible pour de nouvelles opportunités',
         'home.greeting': '👋 Bonjour, je suis',
         'home.imPrefix': 'Je suis',
-        'home.typed': ['Développeur Full Stack', 'Développeur .NET / C#', 'Développeur Vue.js', 'Intégrateur Sage 100'],
+        'home.typed': ['Développeur Full Stack', 'Développeur .NET / C#', 'Développeur Vue.js', 'Développeur Flutter', 'Intégrateur Sage 100'],
         'home.desc': "Développeur Full Stack passionné par la résolution de problèmes complexes. Expérimenté en développement .NET, applications de gestion Sage et intégration de passerelles de facturation électronique connectées à TTN.",
         'home.contactBtn': 'Me contacter',
         'home.cvBtn': 'Télécharger CV',
@@ -88,6 +88,7 @@ var translations = {
         'skills.erp': 'ERP & Intégration',
         'skills.tools': 'Outils & DevOps',
         'skills.data': 'Data & Automatisation',
+        'skills.mobile': 'Développement mobile',
 
         'projects.tag': 'Réalisations',
         'projects.title': 'Projets',
@@ -112,6 +113,8 @@ var translations = {
         'projects.saas': 'Plateforme SaaS',
         'projects.educonnect': 'Plateforme éducative SaaS multi-tenant : cours vidéo, examens à correction automatique et certificats, assistant IA (RAG), paiements Stripe, classes virtuelles, messagerie, rôles (admin, enseignant, élève, parent). Trois langues (FR/EN/AR) avec RTL et thème clair/sombre.',
         'projects.code': 'Voir le code',
+        'projects.equipage': 'Application web RH bilingue (FR/AR) avec trois rôles : administrateur, manager et employé. Congés validés en ligne, présences et pointeuse, paie avec fiches PDF, contrats, notes de frais et exports Excel.',
+        'projects.registre': "Application web pour cabinet d'expertise comptable : dossiers clients, échéancier avec retards et échéances sous 7 jours, suivi du travail et des paiements, honoraires en dinars tunisiens. Sur ordinateur et téléphone, en thème clair ou sombre.",
 
         'edu.tag': 'Formation',
         'edu.title': 'Études & Langues',
@@ -155,8 +158,8 @@ var translations = {
         'form.networkError': 'Erreur réseau, réessaie plus tard.'
     },
     en: {
-        'meta.title': 'Chokri Ben Mahjoub — Full Stack Developer .NET / Vue.js',
-        'meta.description': 'Portfolio of Chokri Ben Mahjoub, Full Stack Developer based in Sfax, Tunisia. Specialized in .NET, Vue.js, Sage 100 integration and TTN electronic invoicing.',
+        'meta.title': 'Chokri Ben Mahjoub — Full Stack Developer .NET / Vue.js / Flutter',
+        'meta.description': 'Portfolio of Chokri Ben Mahjoub, Full Stack Developer based in Sfax, Tunisia. Specialized in .NET, Vue.js, Flutter, Sage 100 integration and TTN electronic invoicing.',
 
         'name.full': 'Chokri Ben Mahjoub',
         'nav.home': 'Home',
@@ -172,7 +175,7 @@ var translations = {
         'home.available': 'Available for new opportunities',
         'home.greeting': "👋 Hi, I'm",
         'home.imPrefix': "I'm a",
-        'home.typed': ['Full Stack Developer', '.NET / C# Developer', 'Vue.js Developer', 'Sage 100 Integrator'],
+        'home.typed': ['Full Stack Developer', '.NET / C# Developer', 'Vue.js Developer', 'Flutter Developer', 'Sage 100 Integrator'],
         'home.desc': 'Full Stack Developer passionate about solving complex problems. Experienced in .NET development, Sage management applications and integrating electronic invoicing gateways connected to TTN.',
         'home.contactBtn': 'Contact me',
         'home.cvBtn': 'Download CV',
@@ -235,6 +238,7 @@ var translations = {
         'skills.erp': 'ERP & Integration',
         'skills.tools': 'Tools & DevOps',
         'skills.data': 'Data & Automation',
+        'skills.mobile': 'Mobile development',
 
         'projects.tag': 'Achievements',
         'projects.title': 'Projects',
@@ -259,6 +263,8 @@ var translations = {
         'projects.saas': 'SaaS platform',
         'projects.educonnect': 'Multi-tenant education SaaS platform: video courses, auto-graded exams and certificates, AI assistant (RAG), Stripe payments, virtual classes, messaging, roles (admin, teacher, student, parent). Three languages (FR/EN/AR) with RTL and light/dark theme.',
         'projects.code': 'View code',
+        'projects.equipage': 'Bilingual (FR/AR) HR web app with three roles: administrator, manager and employee. Online leave approval, attendance and time clock, payroll with PDF payslips, contracts, expense claims and Excel exports.',
+        'projects.registre': "Web app for accounting firms: client files, a schedule showing overdue work and deadlines within 7 days, work and payment tracking, and fees in Tunisian dinars. On desktop and phone, in light or dark theme.",
 
         'edu.tag': 'Education',
         'edu.title': 'Education & Languages',
@@ -303,8 +309,8 @@ var translations = {
     }
 ,
     ar: {
-        'meta.title': 'شكري بن محجوب — مطوّر Full Stack ‏.NET / Vue.js',
-        'meta.description': 'الموقع الشخصي لشكري بن محجوب، مطوّر Full Stack في صفاقس، تونس. متخصص في .NET وVue.js وربط Sage 100 والفوترة الإلكترونية TTN.',
+        'meta.title': 'شكري بن محجوب — مطوّر Full Stack ‏.NET / Vue.js / Flutter',
+        'meta.description': 'الموقع الشخصي لشكري بن محجوب، مطوّر Full Stack في صفاقس، تونس. متخصص في .NET وVue.js وFlutter وربط Sage 100 والفوترة الإلكترونية TTN.',
 
         'name.full': 'شكري بن محجوب',
         'nav.home': 'الرئيسية',
@@ -320,7 +326,7 @@ var translations = {
         'home.available': 'متاح لفرص جديدة',
         'home.greeting': '👋 مرحبًا، أنا',
         'home.imPrefix': 'أنا',
-        'home.typed': ['مطوّر Full Stack', 'مطوّر .NET / C#', 'مطوّر Vue.js', 'مُدمج أنظمة Sage 100'],
+        'home.typed': ['مطوّر Full Stack', 'مطوّر .NET / C#', 'مطوّر Vue.js', 'مطوّر Flutter', 'مُدمج أنظمة Sage 100'],
         'home.desc': 'مطوّر Full Stack شغوف بحل المشكلات المعقدة. لدي خبرة في تطوير .NET وتطبيقات التسيير Sage وربط بوابات الفوترة الإلكترونية المتصلة بـ TTN.',
         'home.contactBtn': 'تواصل معي',
         'home.cvBtn': 'تحميل السيرة الذاتية',
@@ -383,6 +389,7 @@ var translations = {
         'skills.erp': 'ERP والربط',
         'skills.tools': 'الأدوات وDevOps',
         'skills.data': 'البيانات والأتمتة',
+        'skills.mobile': 'تطوير تطبيقات الموبايل',
 
         'projects.tag': 'الإنجازات',
         'projects.title': 'المشاريع',
@@ -407,6 +414,8 @@ var translations = {
         'projects.saas': 'منصة SaaS',
         'projects.educonnect': 'منصة تعليمية SaaS متعددة المؤسسات: دروس فيديو، امتحانات بتصحيح آلي وشهادات، مساعد ذكي (RAG)، دفع عبر Stripe، فصول افتراضية، مراسلة، وأدوار (مسؤول، معلم، تلميذ، ولي). ثلاث لغات (FR/EN/AR) مع RTL وثيم فاتح/داكن.',
         'projects.code': 'عرض الكود',
+        'projects.equipage': 'تطبيق ويب لإدارة الموارد البشرية بلغتين (فرنسية وعربية) وبثلاثة أدوار: مسؤول ومدير وموظف. الموافقة على الإجازات، تسجيل الحضور مع ربط جهاز الحضور، الأجور مع كشوف PDF، العقود، مصاريف العمل والتصدير إلى Excel.',
+        'projects.registre': "تطبيق ويب لمكاتب المحاسبة: ملفات الحرفاء، جدول المواعيد مع المتأخرات والآجال خلال 7 أيام، متابعة الأعمال والدفوعات، والأتعاب بالدينار التونسي. على الحاسوب والهاتف، بثيم فاتح أو داكن.",
 
         'edu.tag': 'التكوين',
         'edu.title': 'التكوين واللغات',
